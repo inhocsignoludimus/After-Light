@@ -77,3 +77,15 @@ Prototype v0.11 — an In Hoc Signo Ludimus game by Rodrigo Torquato Mazzoli.
 Fonts included with the game, under the SIL Open Font License: Pixelify Sans, Cinzel, and Cormorant Garamond (`assets/fonts/OFL.txt`).
 
 Graphics and code were made with the help of AI.
+
+## License
+
+**All rights reserved** © 2026 Rodrigo Torquato Mazzoli — In Hoc Signo Ludimus.
+
+The code and assets in this repository are available to read and to play online, but may **not** be copied, modified or redistributed without written permission. All games by the In Hoc Signo Ludimus studio are the exclusive property of Rodrigo Torquato Mazzoli, with no open-source license. The fonts Pixelify Sans, Cinzel and Cormorant Garamond keep their own SIL Open Font License 1.1, in `assets/fonts/OFL.txt`.
+
+## Licença
+
+**Todos os direitos reservados** © 2026 Rodrigo Torquato Mazzoli — In Hoc Signo Ludimus.
+
+O código e os recursos deste repositório estão disponíveis para consulta e para jogar online, mas **não** podem ser copiados, modificados ou redistribuídos sem autorização por escrito. Todos os jogos do estúdio In Hoc Signo Ludimus são de propriedade exclusiva de Rodrigo Torquato Mazzoli, sem licença de código aberto. As fontes Pixelify Sans, Cinzel e Cormorant Garamond mantêm a licença SIL Open Font License 1.1, em `assets/fonts/OFL.txt`.
